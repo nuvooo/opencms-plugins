@@ -22,8 +22,6 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const pluginsDir = join(root, 'plugins');
 const distDir = join(root, 'dist');
-const RAW_BASE =
-  'https://raw.githubusercontent.com/nuvooo/opencms-plugins/main/dist';
 
 rmSync(distDir, { recursive: true, force: true });
 mkdirSync(distDir, { recursive: true });
@@ -56,7 +54,9 @@ for (const id of ids) {
   entry.description = manifest.description;
   entry.version = manifest.version;
   entry.icon = manifest.icon;
-  entry.downloadUrl = `${RAW_BASE}/${fileName}`;
+  // Relative to catalog.json so OpenCMS resolves it against whatever location
+  // the catalog was loaded from (any branch, or a local file: checkout).
+  entry.downloadUrl = `dist/${fileName}`;
   byId.set(id, entry);
 
   console.log(`packaged ${id} → dist/${fileName}`);
