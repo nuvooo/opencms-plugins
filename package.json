@@ -1,0 +1,13 @@
+{
+  "name": "opencms-plugins",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official plugin marketplace for OpenCMS.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "name": "OpenCMS Plugin Marketplace",
+  "plugins": [
+    {
+      "id": "seo",
+      "name": "SEO",
+      "description": "Search engine optimization: sitemap.xml, robots.txt and site-wide meta defaults.",
+      "version": "1.0.0",
+      "icon": "Search",
+      "author": "nuvooo",
+      "homepage": "https://github.com/nuvooo/opencms-plugins/tree/main/plugins/seo",
+      "downloadUrl": "https://raw.githubusercontent.com/nuvooo/opencms-plugins/main/dist/seo-1.0.0.zip"
+    }
+  ]
+}

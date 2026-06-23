@@ -1,0 +1,14 @@
+{
+  "id": "seo",
+  "name": "SEO",
+  "description": "Search engine optimization: sitemap.xml, robots.txt and site-wide meta defaults.",
+  "version": "1.0.0",
+  "icon": "Search",
+  "navItems": [
+    {
+      "path": "/admin/seo",
+      "label": "SEO",
+      "icon": "Search"
+    }
+  ]
+}
